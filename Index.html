@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Think Beyond — Luxury Interior Design</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="Style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+<header id="siteHeader">
+  <div class="container nav-wrap">
+    <a href="#" class="logo">Think <span>Beyond</span></a>
+    <nav>
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#transform">Transformations</a></li>
+        <li><a href="#process">Interiors</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a href="#contact" class="book-btn"><span>Book Consultation</span></a>
+    <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobileNav">
+  <ul>
+    <li><a href="#hero">Home</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#transform">Transformations</a></li>
+    <li><a href="#process">Interiors</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</div>
+
+<section class="hero" id="hero">
+  <div class="hero-eyebrow" id="heroEyebrow">Think Beyond — Interior Atelier</div>
+  <h1 id="heroTitle">Design <em>Beyond</em><br>Imagination</h1>
+  <p id="heroPara">We shape homes into quiet, cinematic experiences — where every material, light, and line is considered.</p>
+  <a href="#projects" class="hero-cta" id="heroCta">View Our Work →</a>
+
+  <div class="slider-wrap" id="sliderWrap">
+    <div class="slider" id="slider">
+      <div class="slide-card active" data-title="Living Room, Alibaug" data-tag="01 — Living">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=900&auto=format&fit=crop" alt="Living room interior">
+        <div class="slide-overlay"><span class="slide-tag">01 — Living</span><span class="slide-title">The Alibaug Residence</span></div>
+        <div class="slide-progress"></div>
+      </div>
+      <div class="slide-card" data-title="Bedroom, Goa Villa" data-tag="02 — Bedroom">
+        <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?q=80&w=900&auto=format&fit=crop" alt="Bedroom interior">
+        <div class="slide-overlay"><span class="slide-tag">02 — Bedroom</span><span class="slide-title">The Goa Villa</span></div>
+        <div class="slide-progress"></div>
+      </div>
+      <div class="slide-card" data-title="Kitchen, Delhi Penthouse" data-tag="03 — Kitchen">
+        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=900&auto=format&fit=crop" alt="Kitchen interior">
+        <div class="slide-overlay"><span class="slide-tag">03 — Kitchen</span><span class="slide-title">Delhi Sky Penthouse</span></div>
+        <div class="slide-progress"></div>
+      </div>
+      <div class="slide-card" data-title="Outdoor Deck, Lonavala" data-tag="04 — Outdoor">
+        <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?q=80&w=900&auto=format&fit=crop" alt="Outdoor deck">
+        <div class="slide-overlay"><span class="slide-tag">04 — Outdoor</span><span class="slide-title">Lonavala Retreat</span></div>
+        <div class="slide-progress"></div>
+      </div>
+    </div>
+    <div class="slider-arrows">
+      <div class="arrow-btn" id="prevBtn">←</div>
+      <div class="arrow-btn" id="nextBtn">→</div>
+    </div>
+  </div>
+
+  <div class="scroll-cue"><div class="scroll-line"></div>Scroll</div>
+</section>
+
+<section id="about">
+  <div class="container about-grid">
+    <div class="about-img" data-reveal><img src="https://images.unsplash.com/photo-1600210492493-0946911123ea?q=80&w=1200&auto=format&fit=crop" alt="Interior design detail"></div>
+    <div class="about-text" data-reveal>
+      <div class="eyebrow">Our Philosophy</div>
+      <h2>Spaces should feel<br>inevitable, not decorated.</h2>
+      <p>At Think Beyond, we believe luxury is restraint — the discipline to remove until only what matters remains. Every project begins with light, proportion, and how a family actually moves through a day.</p>
+      <p>We work across residences, penthouses, and private retreats, pairing materials sourced globally with craftsmanship rooted in local hands.</p>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <div class="eyebrow">Selected Work</div>
+      <h2>Featured Projects</h2>
+    </div>
+    <div class="projects-grid">
+      <div class="project-card" data-reveal><img src="https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?q=80&w=900&auto=format&fit=crop" alt="Alibaug residence">
+        <div class="project-overlay"><span class="eyebrow">Residential</span><h3>The Alibaug Residence</h3><span class="view-btn">View Project →</span></div>
+      </div>
+      <div class="project-card" data-reveal><img src="https://images.unsplash.com/photo-1600121848594-d8644e57abab?q=80&w=900&auto=format&fit=crop" alt="Delhi penthouse">
+        <div class="project-overlay"><span class="eyebrow">Penthouse</span><h3>Delhi Sky Penthouse</h3><span class="view-btn">View Project →</span></div>
+      </div>
+      <div class="project-card" data-reveal><img src="https://images.unsplash.com/photo-1600585152220-90363fe7e115?q=80&w=900&auto=format&fit=crop" alt="Goa villa">
+        <div class="project-overlay"><span class="eyebrow">Villa</span><h3>The Goa Villa</h3><span class="view-btn">View Project →</span></div>
+      </div>
+      <div class="project-card" data-reveal><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?q=80&w=900&auto=format&fit=crop" alt="Lonavala retreat">
+        <div class="project-overlay"><span class="eyebrow">Retreat</span><h3>Lonavala Retreat</h3><span class="view-btn">View Project →</span></div>
+      </div>
+      <div class="project-card" data-reveal><img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?q=80&w=900&auto=format&fit=crop" alt="Bandra loft">
+        <div class="project-overlay"><span class="eyebrow">Apartment</span><h3>Bandra Loft</h3><span class="view-btn">View Project →</span></div>
+      </div>
+      <div class="project-card" data-reveal><img src="https://images.unsplash.com/photo-1600607688969-a5bfcd646154?q=80&w=900&auto=format&fit=crop" alt="Coorg bungalow">
+        <div class="project-overlay"><span class="eyebrow">Bungalow</span><h3>Coorg Bungalow</h3><span class="view-btn">View Project →</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================================================
+     UNIQUE FEATURE #1: BEFORE / AFTER TRANSFORMATION
+     Drag-to-reveal comparison slider showing a real
+     renovation transformation — great storytelling tool
+     for an interior design brand.
+     =================================================== -->
+<section id="transform">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <div class="eyebrow">Real Transformations</div>
+      <h2>Before &amp; After</h2>
+    </div>
+    <div class="transform-compare" id="baCompare" data-reveal>
+      <img class="ba-after" src="https://images.unsplash.com/photo-1600210492493-0946911123ea?q=80&w=1400&auto=format&fit=crop" alt="After renovation">
+      <div class="ba-before-wrap" id="baBeforeWrap">
+        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=1400&auto=format&fit=crop&sat=-100" alt="Before renovation">
+      </div>
+      <div class="ba-handle" id="baHandle"></div>
+      <span class="ba-tag before-tag">Before</span>
+      <span class="ba-tag after-tag">After</span>
+    </div>
+    <p class="ba-hint">Drag the divider to see the transformation →</p>
+  </div>
+</section>
+
+<section class="process" id="process">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <div class="eyebrow">How We Work</div>
+      <h2>The Process</h2>
+    </div>
+    <div class="timeline">
+      <div class="timeline-line"></div>
+      <div class="timeline-progress" id="timelineProgress"></div>
+      <div class="step" data-reveal><div class="step-num">01</div><h3>Consultation</h3><p>We listen first — your habits, your taste, your budget.</p></div>
+      <div class="step" data-reveal><div class="step-num">02</div><h3>Design</h3><p>Concepts, moodboards, and 3D renders brought to life.</p></div>
+      <div class="step" data-reveal><div class="step-num">03</div><h3>Execution</h3><p>Craftsmen and vendors managed end-to-end, on site.</p></div>
+      <div class="step" data-reveal><div class="step-num">04</div><h3>Handover</h3><p>A finished home, styled and ready to be lived in.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="test-contact" id="contact">
+  <div class="container tc-grid">
+    <div data-reveal>
+      <div class="eyebrow">Client Words</div>
+      <div class="testimonial active" data-index="0">
+        <div class="quote-mark">"</div>
+        <p>Think Beyond didn't just design our home — they understood how we actually wanted to live in it.</p>
+        <div class="test-author">Aditi &amp; Rohan Mehta</div>
+        <div class="test-role">Alibaug Residence</div>
+      </div>
+      <div class="testimonial" data-index="1">
+        <div class="quote-mark">"</div>
+        <p>Every detail felt intentional. The penthouse feels like a five-star retreat we never want to leave.</p>
+        <div class="test-author">Karan Suri</div>
+        <div class="test-role">Delhi Sky Penthouse</div>
+      </div>
+      <div class="testimonial" data-index="2">
+        <div class="quote-mark">"</div>
+        <p>Calm, precise, and quietly luxurious — exactly the brief we gave them, executed perfectly.</p>
+        <div class="test-author">Meera Kapoor</div>
+        <div class="test-role">Goa Villa</div>
+      </div>
+      <div class="test-dots">
+        <div class="dot active" data-dot="0"></div>
+        <div class="dot" data-dot="1"></div>
+        <div class="dot" data-dot="2"></div>
+      </div>
+    </div>
+    <div data-reveal>
+      <div class="eyebrow">Get In Touch</div>
+      <h2 style="margin:16px 0 32px;font-size:32px;font-weight:500;">Start Your Project</h2>
+
+      <!--
+        CONTACT FORM — sends to kingrajput4963@gmail.com via Formspree.
+        SETUP NEEDED (one-time, 2 minutes):
+        1. Go to https://formspree.io and sign up free with kingrajput4963@gmail.com
+        2. Create a new form, it gives you an endpoint like:
+           https://formspree.io/f/xxxxxxxx
+        3. Replace the endpoint below with that ID if you create a new form.
+        4. Formspree sends a confirmation email first time — click to activate.
+        After that, every submission lands directly in that Gmail inbox.
+      -->
+      <form id="contactForm" action="https://formspree.io/f/xpqgkgbg" method="POST">
+        <div class="form-group">
+          <label>Name</label>
+          <input type="text" name="name" placeholder="Your full name" required>
+        </div>
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" name="email" placeholder="you@email.com" required>
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea name="message" rows="3" placeholder="Tell us about your space..." required></textarea>
+        </div>
+        <button type="submit" class="submit-btn" id="submitBtn">Send Enquiry</button>
+        <div class="form-status" id="formStatus"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <div class="footer-logo">Think <span>Beyond</span></div>
+        <p style="margin-top:16px;font-size:13px;max-width:240px;">Interior design studio crafting quiet, cinematic homes.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul><li><a href="#about">Home</a></li><li><a href="#projects">Projects</a></li><li><a href="#process">Interiors</a></li><li><a href="#contact">Contact</a></li></ul>
+        </div>
+        <div class="footer-col">
+          <h4>Studio</h4>
+          <ul><li><a href="#">Mumbai</a></li><li><a href="#">Delhi</a></li><li><a href="#">Goa</a></li></ul>
+        </div>
+      </div>
+      <div>
+        <h4 style="font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);margin-bottom:16px;">Newsletter</h4>
+        <div class="newsletter"><input type="email" placeholder="Your email"><button type="button">Join →</button></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 Think Beyond. All rights reserved.</div>
+      <div class="socials"><a href="#">Instagram</a><a href="#">Pinterest</a><a href="#">LinkedIn</a></div>
+    </div>
+    <div class="designer-credit">
+      Design by <a href="https://www.linkedin.com/in/badalkumar666" target="_blank" rel="noopener noreferrer">Badal Rajput</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ===================================================
+     UNIQUE FEATURE #2: AMBIENT LIGHTING MODE SWITCHER
+     Lets visitors preview the whole site's mood under
+     Morning / Golden Hour / Midnight lighting — directly
+     tied to the interior-design brand story.
+     =================================================== -->
+<div class="lighting-switcher">
+  <span class="ls-label">Ambient Light</span>
+  <div class="ls-modes">
+    <button class="ls-btn active" data-mode="morning" title="Morning Light">☀</button>
+    <button class="ls-btn" data-mode="golden" title="Golden Hour">🌅</button>
+    <button class="ls-btn" data-mode="midnight" title="Midnight">☾</button>
+  </div>
+</div>
+
+<script src="Script.js"></script>
+</body>
+</html> 
